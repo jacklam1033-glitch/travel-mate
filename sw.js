@@ -1,5 +1,5 @@
 // TravelMate Offline-First Service Worker
-const CACHE_NAME = "travelmate-pwa-1798475339700";
+const CACHE_NAME = "travelmate-pwa-1798476933712";
 const PRECACHE_URLS = [
   "./",
   "./apple-touch-icon.png",
@@ -28,7 +28,7 @@ const PRECACHE_URLS = [
   "./index.html",
   "./manifest.json",
   "./metadata.json",
-  "./_expo/static/js/web/index-928e969e8506114b7062b0d64b1249b3.js"
+  "./_expo/static/js/web/index-08d0b3d5fdd50103f52cea496c68a63b.js"
 ];
 
 self.addEventListener('install', (event) => {
