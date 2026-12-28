@@ -1,0 +1,26 @@
+{
+  "name": "旅途誌 TravelMate — 旅行記帳・行程・相簿",
+  "short_name": "旅途誌",
+  "description": "免費離線旅行隨身 App：規劃每日行程時間軸、多幣別記帳與多人 AA 分帳、保存旅行相簿與回憶。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F6A6E",
+  "background_color": "#F6F4EF",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
